@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<title>ALI AKHONDI AI</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d2e;--panel2:#18263a;--text:#edf4ff;--muted:#9fb0c7;--line:#26364d;--green:#32d49a;--red:#ff6b78;--gold:#f2c66d;--blue:#6ea8ff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#0b1220,#101b2b 65%,#0b1220);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.65}
+header{padding:22px 16px 16px;background:#101a2a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:900px;margin:auto;padding:0 14px}.brand{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand h1{font-size:21px;margin:0;letter-spacing:.4px}.tag{font-size:11px;color:var(--green);border:1px solid #22634f;padding:4px 9px;border-radius:20px}
+.sub{color:var(--muted);font-size:12px;margin-top:4px}.tabs{display:flex;gap:8px;overflow:auto;padding:13px 0 0}.tabs button{white-space:nowrap;background:transparent;color:var(--muted);border:1px solid var(--line);padding:8px 13px;border-radius:12px}
+.tabs button.active{background:#203652;color:white;border-color:#45678e}
+main{padding:16px 0 38px}.notice{background:#332b1a;border:1px solid #66552d;color:#ffe4a6;padding:11px 13px;border-radius:13px;font-size:12px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{background:linear-gradient(145deg,var(--panel),#101a29);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px;min-width:0}.metric .k{font-size:12px;color:var(--muted)}.metric .v{font-size:21px;font-weight:bold;margin-top:5px}.metric .hint{font-size:11px;color:var(--muted)}
+h2{font-size:16px;margin:0 0 12px}.muted{color:var(--muted);font-size:12px}label{display:block;font-size:12px;color:var(--muted);margin:9px 0 5px}
+input,select{width:100%;background:#0b1422;color:var(--text);border:1px solid #344760;border-radius:10px;padding:11px;font:inherit;font-size:14px;outline:none}
+button{font:inherit;cursor:pointer}.btn{border:0;background:linear-gradient(110deg,#287bcb,#3863bd);color:white;padding:11px 14px;border-radius:11px;font-weight:bold}.btn.secondary{background:#26374e;border:1px solid #40536d}.btn.full{width:100%;margin-top:12px}
+.row{display:flex;gap:10px;align-items:center}.row>*{flex:1;min-width:0}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:right;padding:10px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:normal}
+.signal{padding:13px;border-radius:13px;background:#17283b;border:1px solid #304863;margin-top:10px}.signal strong{font-size:17px}.buy{color:var(--green)}.sell{color:var(--red)}.wait{color:var(--gold)}
+.small{font-size:11px;color:var(--muted)}.hidden{display:none}.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#23364d;color:#b9d8ff;font-size:11px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:10px 0 25px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="brand"><h1>ALI AKHONDI AI</h1><span class="tag">نسخه رایگان اولیه</span></div>
+ <div class="sub">دستیار تحلیل رمزارز و طلای دیجیتال · فقط تحلیل و پیشنهاد، بدون معامله خودکار</div>
+ <nav class="tabs">
+  <button class="active" data-tab="home">داشبورد</button><button data-tab="analyze">تحلیل دارایی</button><button data-tab="journal">دفتر معاملات</button><button data-tab="settings">تنظیمات</button>
+ </nav>
+</div></header>
+<main class="wrap">
+ <div class="notice">توجه: این نسخه اولیه آفلاین است و قیمت زنده یا اتصال واقعی به هوش مصنوعی ندارد. اعداد نمونه‌اند؛ پیش از تصمیم، قیمت روز را خودت وارد کن. این برنامه سیگنال قطعی نمی‌دهد.</div>
+
+<section id="home">
+ <div class="grid">
+  <div class="card metric"><div class="k">کارمزد خرید</div><div class="v">۰٫۷۵٪</div><div class="hint">طبق اطلاعات اعلام‌شده</div></div>
+  <div class="card metric"><div class="k">کارمزد فروش</div><div class="v">۰٫۷۵٪</div><div class="hint">طبق اطلاعات اعلام‌شده</div></div>
+  <div class="card metric"><div class="k">رشد تقریبی سربه‌سر</div><div class="v" id="breakeven">۱٫۵۱٪</div><div class="hint">با فرض کارمزد هر دو سمت</div></div>
+  <div class="card metric"><div class="k">وضعیت سامانه</div><div class="v" style="font-size:17px;color:var(--gold)">نسخه آزمایشی</div><div class="hint">بدون داده زنده</div></div>
+ </div>
+ <div class="card">
+  <h2>شروع سریع تحلیل</h2>
+  <p class="muted">نام دارایی، قیمت فعلی و قیمت خرید (در صورت داشتن موقعیت) را وارد کن تا محاسبه سود خالص و ارزیابی ساده ریسک انجام شود.</p>
+  <button class="btn full" onclick="showTab('analyze')">رفتن به تحلیل دارایی</button>
+ </div>
+ <div class="card">
+  <h2>قواعد تصمیم‌گیری سامانه</h2>
+  <table><tr><th>شرایط</th><th>خروجی</th></tr><tr><td>داده ناکافی یا نوسان نامشخص</td><td class="wait">صبر / بررسی بیشتر</td></tr><tr><td>سود بالقوه کمتر از هزینه و حاشیه ایمنی</td><td class="wait">عدم ورود</td></tr><tr><td>ریسک زیاد یا حد ضرر نامشخص</td><td class="sell">هشدار ریسک</td></tr></table>
+ </div>
+</section>
+
+<section id="analyze" class="hidden">
+ <div class="two">
+  <div class="card">
+   <h2>ورود اطلاعات دارایی</h2>
+   <label>نوع دارایی</label><select id="kind"><option>رمزارز</option><option>طلای دیجیتال</option><option>تتر / دلار</option></select>
+   <label>نام دارایی (مثلاً BTC، ETH، ENA، طلا)</label><input id="asset" value="BTC" placeholder="نام یا نماد دارایی">
+   <div class="row"><div><label>قیمت فعلی</label><input id="current" type="number" inputmode="decimal" placeholder="مثلاً 3000000"></div><div><label>قیمت خرید (اختیاری)</label><input id="entry" type="number" inputmode="decimal" placeholder="قیمت خرید"></div></div>
+   <div class="row"><div><label>حد ضرر پیشنهادی خودت</label><input id="stop" type="number" inputmode="decimal" placeholder="اختیاری"></div><div><label>هدف قیمت</label><input id="target" type="number" inputmode="decimal" placeholder="اختیاری"></div></div>
+   <label>مبلغ سرمایه (تومان)</label><input id="capital" type="number" inputmode="numeric" value="100000">
+   <button class="btn full" onclick="analyze()">محاسبه و ارزیابی</button>
+  </div>
+  <div class="card">
+   <h2>نتیجه تحلیل</h2><div id="result" class="muted">اطلاعات را وارد کن و دکمه محاسبه را بزن.</div>
+   <p class="small">این تحلیل بر پایه داده‌های دستی و قواعد ساده محاسباتی است؛ اندیکاتورها و اخبار زنده هنوز متصل نیستند.</p>
+  </div>
+ </div>
+</section>
+
+<section id="journal" class="hidden">
+ <div class="card">
+  <h2>ثبت معامله آزمایشی</h2>
+  <div class="row"><div><label>دارایی</label><input id="jasset" placeholder="مثلاً ENA"></div><div><label>مبلغ خرید (تومان)</label><input id="jamount" type="number" placeholder="500000"></div></div>
+  <div class="row"><div><label>قیمت خرید</label><input id="jbuy" type="number"></div><div><label>قیمت فروش</label><input id="jsell" type="number"></div></div>
+  <button class="btn full" onclick="addTrade()">ثبت و محاسبه سود خالص</button>
+ </div>
+ <div class="card"><h2>سوابق ثبت‌شده روی همین دستگاه</h2><div id="trades" class="muted">هنوز معامله‌ای ثبت نشده است.</div><button class="btn secondary full" onclick="clearTrades()">پاک کردن سوابق</button></div>
+</section>
+
+<section id="settings" class="hidden">
+ <div class="card">
+  <h2>تنظیمات محاسبات</h2>
+  <label>کارمزد خرید (درصد)</label><input id="feeBuy" type="number" step="0.01" value="0.75">
+  <label>کارمزد فروش (درصد)</label><input id="feeSell" type="number" step="0.01" value="0.75">
+  <label>حداقل حاشیه سود مورد انتظار بعد از کارمزد (درصد)</label><input id="margin" type="number" step="0.1" value="1">
+  <button class="btn full" onclick="saveSettings()">ذخیره تنظیمات</button>
+  <p class="small">اطلاعات این نسخه فقط در حافظه محلی مرورگر ذخیره می‌شود. با پاک‌کردن داده‌های مرورگر ممکن است حذف شود.</p>
+ </div>
+ <div class="card"><h2>قابلیت‌های نسخه بعدی</h2><p class="muted">اتصال امن به API قیمت‌ها، دریافت اخبار، تحلیل تکنیکال RSI و MACD، بک‌تست و اتصال مدل هوش مصنوعی از طریق سرور امن. این موارد در نسخه فعلی فعال نیستند.</p></div>
+</section>
+</main>
+<footer class="wrap">ALI AKHONDI AI · ابزار کمکی آموزشی، نه توصیه مالی یا تضمین سود</footer>
+<script>
+const $=id=>document.getElementById(id);
+function num(id){return Number($(id).value)}
+function fees(){return {b:num('feeBuy')/100,s:num('feeSell')/100,m:num('margin')/100}}
+function showTab(name){document.querySelectorAll('main section').forEach(x=>x.classList.add('hidden'));$(name).classList.remove('hidden');document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+function fmt(x){return Number(x).toLocaleString('fa-IR',{maximumFractionDigits:2})}
+function saveSettings(){localStorage.setItem('aai_fees',JSON.stringify(fees()));alert('تنظیمات ذخیره شد.')}
+function loadSettings(){try{let x=JSON.parse(localStorage.getItem('aai_fees'));if(x){$('feeBuy').value=x.b*100;$('feeSell').value=x.s*100;$('margin').value=x.m*100}}catch(e){}}
+function analyze(){
+ let p=num('current'),entry=num('entry'),stop=num('stop'),target=num('target'),capital=num('capital'),name=$('asset').value||'دارایی',f=fees();
+ if(!(p>0)){ $('result').innerHTML='<span class="wait">قیمت فعلی معتبر وارد کن.</span>';return;}
+ let cost=p*(1+f.b),sellNet=p*(1-f.s),be=(1+f.b)/(1-f.s)-1;
+ let html=`<div class="signal"><span class="pill">${$('kind').value}</span><br><strong>${name}</strong><p>رشد لازم برای سربه‌سر شدن با کارمزد فعلی: <b>${fmt(be*100)}٪</b></p>`;
+ if(entry>0){let pnl=(p*(1-f.s))/(entry*(1+f.b))-1;html+=`<p>بازده خالص تقریبی از خرید تا فروش: <b class="${pnl>=0?'buy':'sell'}">${fmt(pnl*100)}٪</b></p><p>سود/زیان تقریبی روی سرمایه واردشده: <b>${fmt(capital*pnl)} تومان</b></p>`;}
+ if(target>p){let gain=(target*(1-f.s))/(p*(1+f.b))-1;html+=`<p>بازده خالص تا هدف واردشده: <b class="${gain>f.m?'buy':'wait'}">${fmt(gain*100)}٪</b></p>`;}
+ if(stop>0&&stop<p){let loss=1-(stop*(1-f.s))/(p*(1+f.b));html+=`<p>زیان تقریبی تا حد ضرر: <b class="sell">${fmt(loss*100)}٪</b></p>`;}
+ let verdict='صبر و جمع‌آوری داده بیشتر',cls='wait',reason='قیمت و داده‌های روند، حجم و خبر زنده در دسترس نیستند؛ فقط با یک قیمت نمی‌توان خرید را تأیید کرد.';
+ if(target>p && ((target*(1-f.s))/(p*(1+f.b))-1)>f.m){reason='هدف واردشده از نظر محاسبات کارمزد ظرفیت بازده دارد؛ اما روند و ریسک هنوز تأیید نشده است.';}
+ if(stop>0&&stop<p&&target>p){let rr=(target-p)/(p-stop);html+=`<p>نسبت خام سود به زیان تا هدف/حد ضرر: <b>${fmt(rr)}</b></p>`;if(rr<1.5){verdict='عدم ورود تا بهبود نسبت ریسک به بازده';reason='نسبت خام سود به زیان کمتر از ۱٫۵ است.';}}
+ html+=`<hr style="border-color:#26364d"><strong class="${cls}">${verdict}</strong><p class="small">${reason}</p></div>`;
+ $('result').innerHTML=html;
+}
+function addTrade(){
+ let name=$('jasset').value||'نامشخص',amt=num('jamount'),buy=num('jbuy'),sell=num('jsell'),f=fees();
+ if(!(amt>0&&buy>0&&sell>0)){alert('نام دارایی، مبلغ و هر دو قیمت را وارد کن.');return;}
+ let qty=(amt*(1-f.b))/buy,net=qty*sell*(1-f.s),profit=net-amt;
+ let arr=JSON.parse(localStorage.getItem('aai_trades')||'[]');arr.unshift({name,amt,buy,sell,profit,date:new Date().toLocaleDateString('fa-IR')});localStorage.setItem('aai_trades',JSON.stringify(arr));renderTrades();alert('معامله ثبت شد.');
+}
+function renderTrades(){let arr=JSON.parse(localStorage.getItem('aai_trades')||'[]');$('trades').innerHTML=arr.length?'<table><tr><th>دارایی</th><th>سود خالص</th><th>تاریخ</th></tr>'+arr.map(t=>`<tr><td>${esc(t.name)}</td><td class="${t.profit>=0?'buy':'sell'}">${fmt(t.profit)} تومان</td><td>${t.date}</td></tr>`).join('')+'</table>':'هنوز معامله‌ای ثبت نشده است.'}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function clearTrades(){if(confirm('همه سوابق پاک شود؟')){localStorage.removeItem('aai_trades');renderTrades()}}
+loadSettings();renderTrades();
+</script>
+</body></html>
